@@ -32,7 +32,7 @@ export const benchProgress = [
   { date: '01.11', kg: 50 }, { date: '15.11', kg: 55 }, { date: '01.12', kg: 57.5 }, { date: '08.12', kg: 60 },
 ];
 
-export const user: UserProfile = { name: 'Фрида', email: 'frida@example.com', goal: 'Набор мышечной массы', heightCm: 168, weightKg: 62 };
+export const user: UserProfile = { name: 'Иван', email: 'ivankuzecov25.06.06@gmail.com', goal: 'Набор мышечной массы', heightCm: 185, weightKg: 100 };
 
 export const exerciseName = (id: number) => exercises.find((e) => e.id === id)?.name ?? '—';
 export const workoutVolume = (w: Workout) => w.entries.reduce((s, e) => s + e.sets * e.reps * e.weight, 0);
